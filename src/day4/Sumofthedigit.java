@@ -1,0 +1,16 @@
+package day4;
+import java.util.Scanner;
+public class Sumofthedigit {
+
+	public static void main(String[] args) {
+	
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int r=0;
+		while(a!=0) {
+			r=r+(a%10);
+			a=a/10;
+		}System.out.println(r);
+	}
+
+}
